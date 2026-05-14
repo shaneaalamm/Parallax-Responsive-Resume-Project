@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shane's Personal Portfolio</title>
+    <!-- Simple Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Icon Lib -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    
+    <!-- Floating Background Decor -->
+    <div class="parallax-shape shape-1"></div>
+    <div class="parallax-shape shape-2"></div>
+    <div class="parallax-shape shape-3"></div>
+
+    <!-- Navigation -->
+    <nav>
+      <div class="logo">Shane Aalam Ansari Portfolio</div>
+      <div class="right-nav">
+        <button class="theme-btn" id="theme-toggle"><i class="fas fa-moon"></i></button>
+        <div class="menu-btn"><i class="fas fa-bars"></i></div>
+      </div>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="parallax-bg"></div>
+      <div class="hero-content">
+        <img src="profile.jpg" alt="My Photo" class="hero-img parallax-item" data-speed="0.1">
+        <h1 class="parallax-item" data-speed="0.2">Hi,I'm Shane Aalam Ansari</h1>
+        <p class="parallax-item" data-speed="0.15">I am a <span class="typing-text" style="color: #3498db; font-weight: bold;"></span></p>
+        <div class="hero-btns">
+            <a href="#" class="btn">Download Resume</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+      <h2 class="section-title parallax-item" data-speed="0.05">About Me</h2>
+      <div class="about-content">
+        <p>Hello! I am a passionate Computer Science student currently in 6th Semester(3rd Year). I love building things for the web and learning new technologies. My journey in tech started with a simple "Hello World" in Python, and now I'm exploring the world of Frontend and Backend development.I also solve Data Structure Problem in Java Language.</p>
+        <br>
+        <p>Outside of coding, I enjoy playing Cricket, reading books, and writing poetries.</p>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+      <h2 class="section-title">Education</h2>
+      <div class="edu-card" style="opacity: 0; transform: translateY(20px); transition: 0.5s;">
+        <h3>B.Tech in Computer Science</h3>
+        <span>Galgotias University- Greater Noida(2022 - 2027)</span>
+        <p>Currently pursuing my degree with a focus on data structures and web development. Relevant coursework includes Algorithms, Web App Development, and Database Systems.</p>
+      </div>
+      <div class="edu-card" style="opacity: 0; transform: translateY(20px); transition: 0.5s;">
+        <h3>High School</h3>
+        <span>Promise Land Public Inter COllege-Rupaidiha Bahraich(UP) (2019-2020)</span>
+        <h3>Inter School</h3>
+        <span>Promise Land Public Inter COllege-Rupaidiha Bahraich(UP) (2019-2020)</span>
+        
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skills-container">
+        <div class="skill-item">
+          <div class="skill-info">
+            <span>Java</span>
+            <span>80%</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress" style="width: 75%"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info">
+            <span>HTML/CSS</span>
+            <span>70%</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress" style="width: 90%"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info">
+            <span>JavaScript</span>
+            <span>65%</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress" style="width: 75%"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info">
+            <span>Python</span>
+            <span>65%</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress" style="width: 65%"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-info">
+            <span>React</span>
+            <span>40%</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress" style="width: 60%"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+<section id="projects">
+  <h2 class="section-title parallax-item" data-speed="0.08">
+    My Projects
+  </h2>
+
+  <div class="projects-grid">
+
+    <!-- Project 1 -->
+    <div class="project-card" style="opacity: 0; transform: translateY(20px); transition: 0.5s;">
+      
+      <div class="project-img">
+        Mental Health Prediction Project
+      </div>
+
+      <div class="project-info">
+        <h3>Predicting Mental Health Condition Using Smart Data-Driven Approaches</h3>
+
+        <p>
+          Built an intelligent system to analyze user data and predict potential 
+          mental health conditions for early awareness.
+        </p>
+
+        <p>
+          Implemented data preprocessing, feature selection, and machine learning 
+          models to evaluate behavioral patterns and generate predictive insights.
+        </p>
+
+        <p>
+          Achieved accurate preliminary predictions and demonstrated AI’s 
+          potential in mental health awareness.
+        </p>
+
+        <p class="tech-stack">
+          Python, ML Libraries
+        </p>
+
+        <div class="project-links">
+          <a href="#">
+            Github <i class="fab fa-github"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="project-card" style="opacity: 0; transform: translateY(20px); transition: 0.5s;">
+      
+      <div class="project-img">
+        Task Manager Web App
+      </div>
+
+      <div class="project-info">
+        <h3>Customize Task Manager – Productivity Web App</h3>
+
+        <p>
+          Designed a personalized task management system to enhance productivity 
+          and workflow efficiency.
+        </p>
+
+        <p>
+          Developed a responsive web app featuring custom categories, priorities, 
+          reminders, and progress tracking.
+        </p>
+
+        <p>
+          Enabled users to plan, monitor, and optimize tasks through an intuitive, 
+          user-friendly interface.
+        </p>
+
+        <p class="tech-stack">
+          HTML, CSS, JavaScript, React
+        </p>
+
+        <div class="project-links">
+          <a href="#">
+            Github <i class="fab fa-github"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <h2 class="section-title">Contact Me</h2>
+      <form class="contact-form">
+        <div class="form-group">
+          <label>Name</label>
+          <input type="text" placeholder="Your Name" required>
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" placeholder="Your Email" required>
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea rows="5" placeholder="Your Message" required></textarea>
+        </div>
+        <button type="submit" class="submit-btn">Send Message</button>
+      </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="social-links">
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fab fa-github"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+      <p>&copy; <span id="year"></span> Shane Portfolio. Built with passion.</p>
+    </footer>
+
+    <script src="/script.js"></script>
+    <!-- Vite compatibility script (optional but kept for internal logic if needed) -->
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
